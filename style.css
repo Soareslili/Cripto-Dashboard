@@ -7,11 +7,11 @@
 
 body {
     font-family: 'Arial', sans-serif;
-    background: #f0f0f0;
+    background: #bebebe;
     padding: 20px;
 }
 
-.constainer {
+.container {
     max-width: 800px;
     margin: 0 auto;
     background: #fff;
@@ -40,21 +40,25 @@ button:hover {
 input {
     background: #7f8d7b28;
     padding: 10px 15px;
-    color: #fff;
+    color: #000;
     cursor: pointer;
     border: none;
+    font-size: 1rem;
+    text-transform: capitalize;
 }
 
 
 #listaMoedas {
    display: grid;
    gap: 10px;
+   margin-top: 10px;
 }
 
 .moeda {
     padding: 15px;
     background: #f9f9f9;
     border-left: 4px solid #4caf50;
+    margin-top: 15px;
 }
 
 .moeda h3 {
